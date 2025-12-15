@@ -24,6 +24,18 @@ down:
 logs:
 	docker compose -f docker-compose.local.yml logs -f
 
+# логи frontend
+frontend-logs:
+	docker compose -f docker-compose.local.yml logs -f frontend
+
+# логи backend
+backend-logs:
+	docker compose -f docker-compose.local.yml logs -f backend
+
+# логи db
+db-logs:
+	docker compose -f docker-compose.local.yml logs -f db
+
 # зайти в постгресс и посмотреть что там есть 
 # \du	    список ролей
 # \l	    список баз

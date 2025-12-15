@@ -13,7 +13,6 @@ export const sequelize = new Sequelize({
   logging: false,               // отключаем спам SQL в консоль
 });
 
-
 // 1. Функция: подключение к базе (authenticate)
 export async function connectToDatabase() {
   console.log('🔌 [DB] Trying to authenticate...');

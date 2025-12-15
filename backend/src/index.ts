@@ -2,7 +2,7 @@ import { app } from './app';
 import { connectToDatabase, syncDatabase } from './db/index';
 import type { Server } from 'http';
 
-const PORT = Number(process.env.PORT || 3000);
+const PORT = Number(process.env.PORT || 3001);
 
 //. Функция: запуск HTTP-сервера
 function startHttpServer(): Promise<Server> {
